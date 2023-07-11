@@ -1,5 +1,3 @@
-# Getting started
-
 Its easy to get up and running with fn.css:
 
 ## CDN Link
